@@ -1,0 +1,11 @@
+# KiCad локальні та тимчасові файли
+*.kicad_prl
+*-backups/
+_restore_backup_*/
+_autosave-*
+*.lck
+fp-info-cache
+
+# Редактор
+.history/
+.DS_Store
